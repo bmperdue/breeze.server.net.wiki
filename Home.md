@@ -1,3 +1,4 @@
+[Wiki Source Example](https://github.com/mbostock/d3/wiki/Selections/_edit)
 > [Wiki](Home) ▸ **API Reference**
 
 Everything in D3 is scoped under the `d3` namespace.
